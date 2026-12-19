@@ -23,6 +23,9 @@ st.markdown("""
         color: #1E1E1E;
     }
 
+    header[data-testid="stHeader"] {
+        background-color: #FFFFFF;
+    }
 
     .block-container {
         max-width: 860px;
@@ -87,6 +90,7 @@ st.markdown("""
         margin-bottom: 2.2rem;
     }
 
+    /* Kartu Pertanyaan 2x2: bersih & ringkas */
     .main div.stButton > button,
     section[data-testid="stMain"] div.stButton > button {
         width: 100%;
@@ -94,21 +98,20 @@ st.markdown("""
         background-color: #FFFFFF;
         border: 1px solid #E5E1D8;
         border-radius: 14px;
-        padding: 1.1rem 1.25rem;
+        padding: 0.95rem 1.25rem;
         color: #1E1E1E;
         transition: all 0.2s ease;
         box-shadow: 0 1px 3px rgba(0,0,0,0.03);
         height: auto;
-        min-height: 82px;
+        min-height: 54px;
     }
 
     .main div.stButton > button p,
     section[data-testid="stMain"] div.stButton > button p {
-        font-size: 0.95rem;
-        line-height: 1.45;
+        font-size: 0.96rem;
+        line-height: 1.4;
         margin: 0;
         white-space: normal !important;
-        word-wrap: break-word !important;
     }
 
     .main div.stButton > button:hover,
@@ -129,7 +132,6 @@ if "riwayat_chat" not in st.session_state:
 if "prompt_pilihan" not in st.session_state:
     st.session_state.prompt_pilihan = None
 
-
 def muat_log_riwayat():
     jalur_log = os.path.join("data", "riwayat_belajar.json")
     if os.path.exists(jalur_log):
@@ -139,7 +141,6 @@ def muat_log_riwayat():
         except Exception:
             return []
     return []
-
 
 # ================= SIDEBAR =================
 with st.sidebar:
@@ -173,7 +174,6 @@ with st.sidebar:
 
     st.caption("Asisten ramah untuk membantu memahami soal, konsep dasar, hingga latihan ujian Computer Science.")
 
-
 # ================= AREA UTAMA =================
 if not st.session_state.riwayat_chat and not st.session_state.prompt_pilihan:
     st.markdown('<div class="sapaan-kecil">HALO, SELAMAT DATANG DI GATE STUDY</div>', unsafe_allow_html=True)
@@ -185,7 +185,7 @@ if not st.session_state.riwayat_chat and not st.session_state.prompt_pilihan:
         unsafe_allow_html=True
     )
 
-        col1, col2 = st.columns(2, gap="medium")
+    col1, col2 = st.columns(2, gap="medium")
     with col1:
         if st.button("**Klasifikasi & bahas soal**", use_container_width=True):
             st.session_state.prompt_pilihan = (
@@ -231,7 +231,6 @@ if prompt_aktif:
                 respon = st.session_state.sesi_chat.send_message(prompt_aktif)
                 teks_lengkap = respon.text.strip() if respon.text else ""
 
-                # Jika respon pertama kosong karena habis eksekusi tool, minta model merangkum hasilnya
                 if not teks_lengkap:
                     respon_lanjutan = st.session_state.sesi_chat.send_message(
                         "Tolong sampaikan hasil dari data yang baru saja kamu periksa kepada pengguna dengan ramah dan jelas."
