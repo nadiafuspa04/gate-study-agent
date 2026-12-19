@@ -185,25 +185,25 @@ if not st.session_state.riwayat_chat and not st.session_state.prompt_pilihan:
         unsafe_allow_html=True
     )
 
-    col1, col2 = st.columns(2, gap="medium")
+        col1, col2 = st.columns(2, gap="medium")
     with col1:
-        if st.button("**Klasifikasi & bahas soal**\n\nTempel teks soal untuk deteksi topik dan pembahasan"):
+        if st.button("**Klasifikasi & bahas soal**", use_container_width=True):
             st.session_state.prompt_pilihan = (
                 "Tolong deteksi topik dan jelaskan langkah penyelesaian soal ini dengan bahasa yang mudah dipahami:\n\n"
                 "Which data structure is best suited for implementing recursion?"
             )
             st.rerun()
 
-        if st.button("**Latihan soal Algoritma**\n\nMinta contoh soal beserta pembahasan langkah demi langkah"):
+        if st.button("**Latihan soal Algoritma**", use_container_width=True):
             st.session_state.prompt_pilihan = "Berikan saya 2 latihan soal tentang Algorithms beserta pembahasannya."
             st.rerun()
 
     with col2:
-        if st.button("**Latihan soal Sistem Operasi**\n\nPelajari konsep proses, memori, dan penjadwalan"):
+        if st.button("**Latihan soal Sistem Operasi**", use_container_width=True):
             st.session_state.prompt_pilihan = "Berikan saya 2 latihan soal tentang Operating System beserta penjelasannya."
             st.rerun()
 
-        if st.button("**Tanya konsep dasar CS**\n\nPenjelasan santai dari nol tanpa istilah rumit"):
+        if st.button("**Tanya konsep dasar CS**", use_container_width=True):
             st.session_state.prompt_pilihan = "Jelaskan perbedaan Stack dan Queue dengan perumpamaan sehari-hari yang mudah dipahami."
             st.rerun()
 
