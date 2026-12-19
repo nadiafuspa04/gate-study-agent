@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+*.pyc
+*.zip
+model_gate_bert/
+riwayat_belajar.json

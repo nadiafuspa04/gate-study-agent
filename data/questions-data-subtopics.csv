@@ -1,0 +1,111 @@
+text,label
+What is the worst case time complexity of quicksort when the pivot is always the smallest element?,Algorithms
+Which algorithm design technique is used by Dijkstra's single source shortest path algorithm?,Algorithms
+The recurrence T(n) = 2T(n/2) + n has which solution according to the master theorem?,Algorithms
+"Which of the following problems can be solved using dynamic programming: matrix chain multiplication, longest common subsequence, or both?",Algorithms
+What is the time complexity of Kruskal's algorithm using a union find structure with a graph of E edges?,Algorithms
+"Consider the 0/1 knapsack problem. Which approach guarantees an optimal solution, greedy or dynamic programming?",Algorithms
+Which sorting algorithm has a best case running time of O(n) and is stable?,Algorithms
+"Given a weighted graph with negative edges, which algorithm detects a negative cycle reachable from the source?",Algorithms
+What is the number of comparisons needed in the worst case to merge two sorted arrays of size m and n?,Algorithms
+Which of the following is the asymptotic complexity of binary search on a sorted array of n elements?,Algorithms
+A stack is implemented using an array. What is the condition for stack overflow after n pushes?,Data Structures
+What is the height of a complete binary tree with n nodes?,Data Structures
+"In a max heap with n elements, what is the time complexity of deleting the maximum element?",Data Structures
+Which traversal of a binary search tree gives the keys in sorted order?,Data Structures
+A hash table of size 10 uses linear probing. What happens when the load factor reaches 1?,Data Structures
+Which data structure is used to implement a breadth first search on a graph?,Data Structures
+What is the maximum number of nodes in an AVL tree of height h?,Data Structures
+A queue is implemented using two stacks. What is the amortized cost of each dequeue operation?,Data Structures
+Consider a singly linked list with head pointer only. How many pointer changes are needed to reverse the list?,Data Structures
+How many null pointers does a binary tree with n nodes contain?,Data Structures
+Which scheduling algorithm may cause starvation of low priority processes?,Operating Systems
+A semaphore is initialised to 1. Two processes call wait and signal in the wrong order. What problem can occur?,Operating Systems
+Consider a system with four resource types and the Banker's algorithm. Is the following state safe?,Operating Systems
+What is the effective memory access time with a page fault rate of p and a TLB hit ratio of 80 percent?,Operating Systems
+Which page replacement algorithm suffers from Belady's anomaly?,Operating Systems
+"In a system using round robin scheduling with time quantum q, what happens when q becomes very large?",Operating Systems
+What are the four necessary conditions for a deadlock to occur in a system of processes?,Operating Systems
+A process in the running state makes an I/O request. To which state does it move?,Operating Systems
+Which of the following is not a function of the translation lookaside buffer during address translation?,Operating Systems
+How many page table entries are needed for a 32 bit virtual address space with 4 KB pages?,Operating Systems
+Which normal form removes transitive dependencies from a relation?,DBMS
+"Consider the relation R(A, B, C, D) with functional dependencies A -> B and B -> C. What are the candidate keys?",DBMS
+Which SQL clause is used to filter groups after an aggregation has been performed?,DBMS
+A schedule is conflict serializable if its precedence graph has which property?,DBMS
+What is the difference between a clustered index and a non clustered index in a B+ tree?,DBMS
+Which isolation level prevents dirty reads but allows non repeatable reads?,DBMS
+"Given the relational algebra expression, how many tuples are returned by the natural join of the two relations?",DBMS
+Which of the following ACID properties ensures that a committed transaction survives a crash?,DBMS
+What is the maximum number of keys in a B+ tree of order m and height h?,DBMS
+Two phase locking protocol guarantees which property of a transaction schedule?,DBMS
+What is the maximum number of hosts in a subnet with the mask 255.255.255.192?,Computer Networks
+"In the TCP protocol, what is the size of the congestion window after a timeout occurs?",Computer Networks
+Which layer of the OSI model is responsible for routing packets between different networks?,Computer Networks
+A sliding window protocol uses a 3 bit sequence number. What is the maximum window size for go back N?,Computer Networks
+What is the purpose of the three way handshake in TCP connection establishment?,Computer Networks
+Which routing algorithm uses the Bellman Ford approach to compute shortest paths between routers?,Computer Networks
+A link has a bandwidth of 1 Mbps and a propagation delay of 20 ms. What is the bandwidth delay product?,Computer Networks
+"In CSMA/CD, what is the minimum frame size needed to detect a collision on a 10 Mbps Ethernet?",Computer Networks
+Which protocol maps an IP address to a MAC address within a local network?,Computer Networks
+What is the role of the DNS resolver when a client queries a domain name?,Computer Networks
+Which of the following languages is accepted by a deterministic finite automaton but not by any pushdown automaton?,Theory of Computation
+"Is the language L = {a^n b^n c^n | n >= 1} regular, context free, or neither?",Theory of Computation
+"How many states does the minimal DFA have for strings over {0,1} ending with 01?",Theory of Computation
+The pumping lemma for regular languages is used to prove what kind of statement?,Theory of Computation
+Which of the following problems about Turing machines is undecidable?,Theory of Computation
+Consider a context free grammar with the productions S -> aSb | epsilon. What language does it generate?,Theory of Computation
+"Which class of languages is closed under complementation: regular, context free, or both?",Theory of Computation
+Convert the given non deterministic finite automaton with epsilon moves into an equivalent DFA. How many states result?,Theory of Computation
+Rice's theorem states that which kind of properties of recursively enumerable languages are undecidable?,Theory of Computation
+A pushdown automaton accepts by empty stack. Which language class does it recognise?,Theory of Computation
+Which phase of a compiler checks that the operands of an expression have compatible types?,Compiler Design
+Consider the grammar E -> E + T | T. Remove the left recursion from this grammar.,Compiler Design
+What is the FIRST and FOLLOW set of the non terminal A in the given LL(1) grammar?,Compiler Design
+Which parsing technique is used by an LR(0) parser and what kind of conflicts can it have?,Compiler Design
+How many tokens does the lexical analyser produce for the statement x = y + 10 * z;?,Compiler Design
+"In syntax directed translation, what is the difference between synthesized and inherited attributes?",Compiler Design
+Which of the following is a machine independent code optimisation: constant folding or register allocation?,Compiler Design
+"Given three address code for the expression a = b * c + d, how many temporary variables are required?",Compiler Design
+What is the purpose of the symbol table during semantic analysis in a compiler?,Compiler Design
+A shift reduce parser has a reduce reduce conflict. Which grammar property causes this?,Compiler Design
+Simplify the boolean expression F = A'B + AB' + AB using a Karnaugh map.,Digital Logic
+How many flip flops are needed to build a synchronous counter that counts from 0 to 11?,Digital Logic
+What is the minimum number of NAND gates required to implement an XOR gate?,Digital Logic
+A 4 to 1 multiplexer is used to implement a three variable boolean function. How many select lines are needed?,Digital Logic
+What is the 2's complement representation of the decimal number -25 using 8 bits?,Digital Logic
+"Which of the following circuits is a sequential circuit: decoder, half adder, or JK flip flop?",Digital Logic
+"A full adder has inputs A, B and carry in. What is the expression for the carry out?",Digital Logic
+How many minterms does a boolean function of four variables have in its canonical sum of products form?,Digital Logic
+What is the propagation delay of a 4 bit ripple carry adder if each full adder has a delay of 10 ns?,Digital Logic
+The characteristic equation of a T flip flop is given by which expression?,Digital Logic
+A processor has a 5 stage pipeline. What is the speedup for 100 instructions assuming no stalls?,Computer Organization and Architecture
+A direct mapped cache has 64 lines and a block size of 16 bytes. How many bits are used for the tag?,Computer Organization and Architecture
+"What is the average memory access time given a hit ratio of 90 percent, a cache time of 5 ns and a memory time of 100 ns?",Computer Organization and Architecture
+Which addressing mode is used when the operand is stored in a register and the address is in memory?,Computer Organization and Architecture
+How many data hazards occur in the following instruction sequence executed on a pipelined processor?,Computer Organization and Architecture
+A CPU has a clock frequency of 2 GHz and a CPI of 1.5. What is the MIPS rating of the processor?,Computer Organization and Architecture
+Which of the following is the difference between RISC and CISC instruction set architectures?,Computer Organization and Architecture
+A DMA controller transfers data between memory and an I/O device. When does the CPU regain bus control?,Computer Organization and Architecture
+What is the size of the control store in a microprogrammed control unit with 256 micro instructions of 32 bits?,Computer Organization and Architecture
+"In a two level memory with a write back policy, when is a dirty cache block written to main memory?",Computer Organization and Architecture
+How many different ways can 5 people be seated around a circular table?,Discrete Mathematics
+Which of the following graphs is planar according to Kuratowski's theorem?,Discrete Mathematics
+What is the chromatic number of a complete graph with n vertices?,Discrete Mathematics
+Let R be a relation on set A. Which properties make R an equivalence relation?,Discrete Mathematics
+How many onto functions exist from a set of 4 elements to a set of 3 elements?,Discrete Mathematics
+Solve the recurrence relation a(n) = 3a(n-1) - 2a(n-2) with a(0) = 1 and a(1) = 3.,Discrete Mathematics
+"A tree has 10 vertices. How many edges does it contain, and how many spanning trees does it have?",Discrete Mathematics
+"Which of the following propositional formulas is a tautology: p implies q, or p or not p?",Discrete Mathematics
+How many subsets of a set with 6 elements contain at least one element?,Discrete Mathematics
+"What is the number of edges in a complete bipartite graph K(m, n)?",Discrete Mathematics
+What is the determinant of a 3 by 3 matrix whose rows are linearly dependent?,Engineering Mathematics
+"Find the eigenvalues of the matrix with entries 2, 1, 1, 2.",Engineering Mathematics
+A fair die is thrown twice. What is the probability that the sum of the two outcomes is 8?,Engineering Mathematics
+Evaluate the limit of sin(x)/x as x approaches zero.,Engineering Mathematics
+"What is the expected value of a random variable with a binomial distribution B(n, p)?",Engineering Mathematics
+Find the rank of the matrix obtained after applying gaussian elimination on the augmented system.,Engineering Mathematics
+Compute the definite integral of x squared from 0 to 3.,Engineering Mathematics
+Two events A and B are independent with P(A) = 0.4 and P(B) = 0.5. What is P(A union B)?,Engineering Mathematics
+Which of the following is the Taylor series expansion of e^x around zero?,Engineering Mathematics
+A system of linear equations has more unknowns than equations. How many solutions can it have?,Engineering Mathematics
